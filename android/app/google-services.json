@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "950081354435",
+    "project_id": "portfolio-d4d22",
+    "storage_bucket": "portfolio-d4d22.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:950081354435:android:20552e5b191d6e835d0076",
+        "android_client_info": {
+          "package_name": "com.example.internship"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQk5ZExoy_Z06zKcy-Jo2BKb8eP1oq98M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
